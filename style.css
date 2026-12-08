@@ -1,0 +1,907 @@
+
+/*
+Project Name: FitZone - Gym & Fitness Website
+File Name: style.css
+Purpose: This file controls the overall design, colours,
+layout, spacing, and appearance of the FitZone website.
+*/
+
+/* General Styling */
+/* Applies common styling to all HTML elements */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sets the default background, text colour, and font of the website */
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Navigation Bar */
+/* Styles the navigation menu at the top of the website */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background-color: #1a1a1a;
+}
+
+/* Styles the FitZone website logo */
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Highlights the ZONE part of the logo in red */
+
+.logo span {
+    color: #e63946;
+}
+
+/* Arranges navigation links horizontally */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+/* Styles the navigation links */
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Changes link colour when the mouse moves over it */
+
+.nav-links a:hover {
+    color: #e63946;
+}
+
+/* Styles the Join Now button in the navigation bar */
+
+.join-btn {
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Changes button background colour when hovered */
+
+.join-btn:hover {
+    background-color: #c1121f;
+}
+
+
+/* Hero Section */
+/* Creates the main introductory section of the homepage */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    /* Adds a dark overlay and background fitness image */
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600");
+
+    /* Makes the background image cover the entire section */
+
+    background-size: cover;
+
+    /* Positions the background image in the centre */
+
+    background-position: center;
+}
+
+/* Controls the width of the hero section content */
+
+.hero-content {
+    max-width: 650px;
+}
+
+/* Styles the small heading above the main hero title */
+
+.hero-content h4 {
+    color: #e63946;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+/* Styles the main heading of the homepage */
+
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+/* Highlights part of the main heading in red */
+
+.hero-content h1 span {
+    color: #e63946;
+}
+
+/* Styles the introductory paragraph */
+
+.hero-content p {
+    color: #dddddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Styles the main button in the hero section */
+
+.hero-btn {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Changes the hero button colour when hovered */
+
+/* Styles the hero button when the mouse moves over it */
+
+.hero-btn:hover {
+    background-color: #c1121f;
+}
+
+
+/* Why Choose FitZone Section */
+/* Styles the section that explains the benefits of joining FitZone */
+
+.why-choose {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #181818;
+}
+
+/* Section Heading */
+/* Controls the appearance of the section heading */
+
+.why-choose h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Highlights part of the section heading in red */
+
+.why-choose h2 span {
+    color: #e63946;
+}
+
+/* Section Description */
+/* Styles the paragraph below the section heading */
+
+.section-description {
+    color: #cccccc;
+    font-size: 16px;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+/* Feature Cards */
+/* Arranges the feature cards in a flexible horizontal layout */
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Styles each individual feature card */
+
+.feature-card {
+    background-color: #242424;
+    padding: 30px 20px;
+    width: 230px;
+    border-radius: 8px;
+    border-bottom: 3px solid #e63946;
+    transition: 0.3s;
+}
+
+/* Feature Card Hover */
+/* Moves the feature card slightly upward when hovered */
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    background-color: #303030;
+}
+
+/* Styles the heading inside each feature card */
+
+.feature-card h3 {
+    color: #e63946;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+/* Styles the description inside each feature card */
+
+.feature-card p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Our Fitness Programs Section */
+/* Styles the section that displays available fitness programs */
+
+.programs {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #111111;
+}
+
+/* Programs Heading */
+/* Controls the appearance of the programs section heading */
+
+.programs h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Highlights part of the programs heading in red */
+
+.programs h2 span {
+    color: #e63946;
+}
+
+/* Program Cards */
+/* Arranges all fitness program cards in a flexible layout */
+
+.program-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Styles each individual fitness program card */
+
+.program-card {
+    background-color: #242424;
+    width: 230px;
+    padding: 35px 20px;
+    border-radius: 8px;
+    border-bottom: 3px solid #e63946;
+    transition: 0.3s;
+}
+
+/* Adds a hover effect to the program cards */
+
+.program-card:hover {
+    transform: translateY(-8px);
+    background-color: #303030;
+}
+
+/* Styles the heading inside each program card */
+
+.program-card h3 {
+    color: #e63946;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+/* Styles the description inside each program card */
+
+.program-card p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Our Trainers Section */
+/* Styles the section that displays the FitZone trainers */
+
+.trainers {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #181818;
+}
+
+/* Trainers Heading */
+/* Controls the appearance of the trainers section heading */
+
+.trainers h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Highlights part of the trainers heading in red */
+
+.trainers h2 span {
+    color: #e63946;
+}
+
+
+/* Trainer Cards */
+/* Arranges all trainer cards in a flexible horizontal layout */
+
+.trainer-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Styles each individual trainer card */
+
+.trainer-card {
+    background-color: #242424;
+    width: 230px;
+    padding-bottom: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    border-bottom: 3px solid #e63946;
+    transition: 0.3s;
+}
+
+/* Moves the trainer card slightly upward when hovered */
+
+.trainer-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Controls the size and appearance of trainer images */
+
+.trainer-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Styles the trainer's name */
+
+.trainer-card h3 {
+    color: #e63946;
+    font-size: 19px;
+    margin: 18px 0 8px;
+}
+
+/* Styles the trainer's job title or speciality */
+
+.trainer-card p {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+
+/* Membership Plans Section */
+/* Styles the section displaying available gym membership plans */
+
+.membership {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #111111;
+}
+
+/* Membership Heading */
+/* Controls the appearance of the membership section heading */
+
+.membership > h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Highlights part of the membership heading in red */
+
+.membership > h2 span {
+    color: #e63946;
+}
+
+/* Membership Cards */
+/* Arranges membership plan cards in a flexible layout */
+
+.membership-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Styles each individual membership plan card */
+
+.membership-card {
+    background-color: #242424;
+    width: 280px;
+    padding: 35px 20px;
+    border-radius: 8px;
+    border: 1px solid #444444;
+    transition: 0.3s;
+}
+
+/* Adds a hover effect and red border to membership cards */
+
+.membership-card:hover {
+    transform: translateY(-8px);
+    border-color: #e63946;
+}
+
+/* Styles the membership plan name */
+
+.membership-card h3 {
+    color: #e63946;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+/* Styles the membership price */
+
+.membership-card h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Styles additional text beside the membership price */
+
+.membership-card h2 span {
+    color: #cccccc;
+    font-size: 13px;
+}
+
+/* Styles the facilities or details listed in each plan */
+
+.membership-card p {
+    color: #cccccc;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Popular Plan */
+/* Highlights the popular membership plan with a red border */
+
+.membership-card.popular {
+    border: 2px solid #e63946;
+}
+
+/* Join Button */
+/* Styles the button used to select a membership plan */
+
+.plan-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Changes the join button background colour when hovered */
+
+.plan-btn:hover {
+    background-color: #c1121f;
+}
+
+
+/* Contact Section */
+/* Styles the contact section of the FitZone website */
+
+.contact {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #181818;
+}
+
+/* Contact Heading */
+/* Controls the appearance of the contact section heading */
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Highlights part of the contact heading in red */
+
+.contact h2 span {
+    color: #e63946;
+}
+
+/* Contact Form Container */
+/* Positions the contact form in the centre of the section */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Contact Form */
+/* Arranges the contact form fields vertically */
+
+.contact-form {
+    width: 100%;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Styles the input fields and message box */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #242424;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Highlights an input field when the user selects it */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #e63946;
+}
+
+/* Allows the message box to be resized vertically */
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+
+
+/* Send Message Button */
+/* Styles the button used to submit the contact form */
+
+.contact-form button {
+    padding: 15px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Changes the send message button colour when hovered */
+
+.contact-form button:hover {
+    background-color: #c1121f;
+}
+
+
+/* Footer Section */
+/* Styles the bottom section of the FitZone website */
+
+.footer {
+    background-color: #0a0a0a;
+    padding: 50px 8% 20px;
+}
+
+/* Footer Container */
+/* Arranges footer content into flexible columns */
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* Footer Logo */
+/* Styles the FitZone logo displayed in the footer */
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    max-width: 300px;
+}
+
+/* Highlights part of the footer logo in red */
+
+.footer-logo span {
+    color: #e63946;
+}
+
+/* Styles the description below the footer logo */
+
+.footer-logo p {
+    color: #cccccc;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* Footer Links */
+/* Arranges footer navigation links vertically */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Styles the footer links heading */
+
+.footer-links h3 {
+    color: #e63946;
+    margin-bottom: 8px;
+}
+
+/* Styles individual footer navigation links */
+
+.footer-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Changes footer link colour when hovered */
+
+.footer-links a:hover {
+    color: #e63946;
+}
+
+/* Footer Bottom */
+/* Styles the bottom copyright area of the website */
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333333;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+
+/* Styles the copyright text */
+
+.footer-bottom p {
+    color: #999999;
+    font-size: 13px;
+}
+
+
+/* Smooth Scrolling */
+/* Enables smooth scrolling when navigating between page sections */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* About Us Page */
+/* Styles the main About Us page section */
+
+.about-page {
+    min-height: 500px;
+    padding: 100px 10%;
+    text-align: center;
+    background-color: #181818;
+}
+
+/* Styles the main heading of the About Us page */
+
+.about-page h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+/* Highlights part of the About Us heading in red */
+
+.about-page h1 span {
+    color: #e63946;
+}
+
+/* Styles paragraphs on the About Us page */
+
+.about-page p {
+    max-width: 800px;
+    margin: 20px auto;
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* Responsive Design for Mobile Devices */
+/* Adjusts the website layout for screens up to 768px wide */
+
+@media (max-width: 768px) {
+
+    /* Arranges the navigation bar vertically on smaller screens */
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    /* Allows navigation links to wrap onto multiple lines */
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Adjusts the hero section for smaller screens */
+
+    .hero {
+        padding: 50px 5%;
+        text-align: center;
+    }
+
+    /* Reduces the main hero heading size */
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    /* Arranges cards vertically on smaller screens */
+
+    .features,
+    .program-container,
+    .trainer-container,
+    .membership-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Adjusts card widths for mobile devices */
+
+    .feature-card,
+    .program-card,
+    .trainer-card,
+    .membership-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* Arranges footer content vertically on smaller screens */
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    /* Adjusts the contact form width for smaller screens */
+
+    .contact-form {
+        width: 100%;
+    }
+
+}
+
+
+/* Professional Design Improvements */
+
+/* Smooth transitions */
+/* Adds smooth animation effects to links, buttons, and form fields */
+
+a, button, input, textarea {
+    transition: all 0.3s ease;
+}
+
+
+/* Button Hover Effect */
+/* Moves buttons slightly upward when the mouse moves over them */
+
+button:hover,
+.join-btn:hover,
+.plan-btn:hover,
+.hero-btn:hover {
+    transform: translateY(-3px);
+}
+
+
+/* Form Focus Effect */
+/* Highlights input fields when the user clicks or selects them */
+
+input:focus,
+textarea:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 8px rgba(230, 57, 70, 0.3);
+}
+
+
+/* Custom Text Selection */
+/* Changes the background and text colour when users select text */
+
+::selection {
+    background-color: #e63946;
+    color: white;
+}
+
+
+/* Better Scrollbar */
+/* Controls the appearance of the browser scrollbar */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Sets the background colour of the scrollbar track */
+
+::-webkit-scrollbar-track {
+    background-color: #111111;
+}
+
+/* Styles the movable scrollbar handle */
+
+::-webkit-scrollbar-thumb {
+    background-color: #e63946;
+    border-radius: 10px;
+}
+
+
+/* Card Design Improvements */
+/* Adds shadow effects to all feature, program, trainer, and membership cards */
+
+.feature-card,
+.program-card,
+.trainer-card,
+.membership-card {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Card Hover Effect */
+/* Adds a red shadow when the mouse moves over a card */
+
+.feature-card:hover,
+.program-card:hover,
+.trainer-card:hover,
+.membership-card:hover {
+    box-shadow: 0 10px 25px rgba(230, 57, 70, 0.2);
+}
+
+
+/* Image Hover Effect */
+/* Adds a smooth animation to trainer images */
+
+.trainer-card img {
+    transition: transform 0.4s ease;
+}
+
+/* Slightly enlarges the trainer image when its card is hovered */
+
+.trainer-card:hover img {
+    transform: scale(1.05);
+}

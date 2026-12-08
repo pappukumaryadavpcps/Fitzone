@@ -1,0 +1,159 @@
+
+<!--
+    Project Name: FitZone - Gym & Fitness Website
+    File Name: contact.html
+
+    Purpose:
+    This file provides a Contact page for FitZone.
+    It allows visitors to enter their name, email,
+    subject, and message through a contact form.
+    It also contains the navigation bar and footer.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Defines character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the website adjust to different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title displayed in the browser tab -->
+    <title>Contact - FitZone</title>
+
+    <!-- Connects the external CSS file for website styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==================== Navigation Bar ==================== -->
+    <!-- Provides links to different pages of the website -->
+
+    <header>
+        <nav class="navbar">
+
+            <!-- Website logo -->
+            <div class="logo">FIT<span>ZONE</span></div>
+
+            <!-- Navigation menu -->
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Button that redirects visitors to the Contact page -->
+            <a href="contact.html" class="join-btn">Join Now</a>
+
+        </nav>
+    </header>
+
+
+    <!-- ==================== Contact Section ==================== -->
+    <!-- Allows visitors to contact the FitZone team -->
+
+    <section class="contact">
+
+        <!-- Contact section heading -->
+        <h2>CONTACT <span>US</span></h2>
+
+        <!-- Short introduction for visitors -->
+        <p class="section-description">
+            Have questions? Get in touch with us. We are happy to help!
+        </p>
+
+        <!-- Container for the contact form -->
+        <div class="contact-container">
+
+            <!-- Contact form collects visitor information -->
+            <form class="contact-form" id="contactForm">
+
+                <!-- Input field for visitor's full name -->
+                <input
+                    type="text"
+                    name="full_name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <!-- Input field for visitor's email address -->
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <!-- Input field for the message subject -->
+                <input
+                    type="text"
+                    name="subject"
+                    placeholder="Your Subject"
+                    required
+                >
+
+                <!-- Text area for writing a message -->
+                <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <!-- Button for submitting the contact form -->
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- ==================== Footer Section ==================== -->
+    <!-- Displays the website logo, description, navigation links and copyright -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- Footer logo and website description -->
+            <div class="footer-logo">
+                FIT<span>ZONE</span>
+                <p>Your fitness journey starts here. Build strength, confidence, and a healthier lifestyle with FitZone.</p>
+            </div>
+
+            <!-- Quick navigation links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <a href="index.html#home">Home</a>
+                <a href="about.html">About</a>
+                <a href="programs.html">Programs</a>
+                <a href="trainers.html">Trainers</a>
+                <a href="membership.html">Membership</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+        <!-- Copyright information -->
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 FitZone. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- ==================== JavaScript Connection ==================== -->
+    <!-- Connects the external JavaScript file for contact form functionality -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
